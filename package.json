@@ -1,0 +1,14 @@
+{
+  "name": "steamclean-leapcell",
+  "version": "1.0.0",
+  "description": "SteamClean static website for professional carpet cleaning in Leeds",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
